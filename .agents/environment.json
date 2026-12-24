@@ -1,0 +1,9 @@
+{
+  "install": "command -v python3 >/dev/null 2>&1 || (sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y python3)",
+  "terminals": [
+    {
+      "name": "Static Server",
+      "command": "python3 -m http.server 8000 --bind 127.0.0.1"
+    }
+  ]
+}
